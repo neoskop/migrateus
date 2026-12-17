@@ -24,8 +24,8 @@ importers:
         specifier: 5.2.2
         version: 5.2.2(@types/node@24.19.5)
       '@inquirer/figures':
-        specifier: 2.0.9
-        version: 2.0.9
+        specifier: 2.1.1
+        version: 2.1.1
       '@inquirer/password':
         specifier: 5.2.3
         version: 5.2.3(@types/node@24.19.5)
