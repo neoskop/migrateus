@@ -2,7 +2,7 @@ import { LoggerService } from '../logger/logger.service.js';
 import { LOGGER_MODULE_PROVIDER } from '../logger/logger.constants.js';
 import { BadRequestException, Inject, Injectable } from '@nestjs/common';
 import * as fs from 'fs';
-import yaml from 'js-yaml';
+import * as yaml from 'js-yaml';
 import { Config } from './config.interface.js';
 import chalk from 'chalk';
 import dotenv from 'dotenv';
