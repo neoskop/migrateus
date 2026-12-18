@@ -22,7 +22,7 @@ import { EnvironmentService } from '../environment/environment.service.js';
 import confirm from '@inquirer/confirm';
 import semver from 'semver';
 import fs from 'node:fs';
-import yaml from 'js-yaml';
+import * as yaml from 'js-yaml';
 import { SchemaDiffPromptService } from './schema-diff-prompt/schema-diff-prompt.service.js';
 import { ProgressService } from '../progress/progress.service.js';
 import { highlight } from 'cli-highlight';
