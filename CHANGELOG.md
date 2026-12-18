@@ -2,6 +2,23 @@
 
 All notable changes to this project will be documented in this file.
 
+## [4.0.6] - 2026-12-18
+
+### 🐛 Bug Fixes
+
+- *(deps)* Update dependency file-type to v22.2.0 ([#1162](https://github.com/neoskop/migrateus/issues/1162))
+- *(deps)* Update dependency js-yaml to v4.3.3 ([#1176](https://github.com/neoskop/migrateus/issues/1176))
+- *(deps)* Update dependency semver to v7.8.6 ([#1177](https://github.com/neoskop/migrateus/issues/1177))
+- *(deps)* Update nest monorepo to v11.2.12 ([#1178](https://github.com/neoskop/migrateus/issues/1178))
+- *(deps)* Update dependency @inquirer/confirm to v6.4.2 ([#1184](https://github.com/neoskop/migrateus/issues/1184))
+- *(deps)* Update dependency @inquirer/expand to v5.2.2 ([#1185](https://github.com/neoskop/migrateus/issues/1185))
+- *(deps)* Update dependency @inquirer/figures to v2.1.1 ([#1186](https://github.com/neoskop/migrateus/issues/1186))
+- *(deps)* Update dependency @inquirer/password to v5.3.2 ([#1188](https://github.com/neoskop/migrateus/issues/1188))
+- *(deps)* Update dependency @inquirer/select to v5.3.2 ([#1190](https://github.com/neoskop/migrateus/issues/1190))
+- *(deps)* Update dependency @inquirer/type to v4.3.2 ([#1191](https://github.com/neoskop/migrateus/issues/1191))
+- *(deps)* Update dependency file-type to v22.3.0 ([#1192](https://github.com/neoskop/migrateus/issues/1192))
+- *(deps)* Update dependencies ([#1198](https://github.com/neoskop/migrateus/issues/1198))
+
 ## [4.0.5] - 2026-10-16
 
 ### 🐛 Bug Fixes
