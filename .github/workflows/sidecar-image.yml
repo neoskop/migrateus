@@ -1,13 +1,24 @@
 name: Sidecar image
 
 # Builds and publishes the bundled `neoskop/migrateus` sidecar image (all DB
-# clients + pgloader). Runs when a release is published (the Release workflow
-# tags `v<version>`), or manually. Requires repo secrets DOCKERHUB_USERNAME and
-# DOCKERHUB_TOKEN. See docs/sidecar-image.md.
+# clients + pgloader). The Release workflow calls it for every release; it can
+# also be run manually. A `release: published` trigger does not work here: the
+# Release workflow creates the release with GITHUB_TOKEN, and events caused by
+# that token never start other workflows. Requires repo secrets
+# DOCKERHUB_USERNAME and DOCKERHUB_TOKEN. See docs/sidecar-image.md.
 
 on:
-  release:
-    types: [published]
+  workflow_call:
+    inputs:
+      tag:
+        description: "Image tag to publish (e.g. 2.7.0)"
+        required: true
+        type: string
+    secrets:
+      DOCKERHUB_USERNAME:
+        required: true
+      DOCKERHUB_TOKEN:
+        required: true
   workflow_dispatch:
     inputs:
       tag:

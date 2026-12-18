@@ -30,7 +30,7 @@ migrateus restore-db --image neoskop/migrateus:2.7.0 ./backup.tgz aca-prod
 
 The image is built and pushed by [`.github/workflows/sidecar-image.yml`](../.github/workflows/sidecar-image.yml):
 
-- **Trigger:** when a GitHub release is published (the `Release` workflow tags `v<version>`), or manually via *workflow_dispatch* with a `tag` input.
+- **Trigger:** the `Release` workflow calls it as its last job with the released version, or manually via *workflow_dispatch* with a `tag` input.
 - **Tags:** `neoskop/migrateus:latest` and `neoskop/migrateus:<version>`.
 - **Platforms:** `linux/amd64,linux/arm64`.
 - **Secrets required:** `DOCKERHUB_USERNAME`, `DOCKERHUB_TOKEN`.

@@ -12,13 +12,16 @@ on:
           - minor
           - major
 
-permissions:
-  contents: write
-  id-token: write
+permissions: {}
 
 jobs:
   release:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write # push release commit and tag, create the release
+      id-token: write # npm provenance
+    outputs:
+      image_tag: ${{ steps.version.outputs.image_tag }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
@@ -43,6 +46,7 @@ jobs:
           pnpm version --no-git-tag-version "$BUMP"
           version="v$(node -p "require('./package.json').version")"
           echo "version=$version" >> "$GITHUB_OUTPUT"
+          echo "image_tag=${version#v}" >> "$GITHUB_OUTPUT"
 
       - name: Generate version file & build
         run: |
@@ -72,3 +76,16 @@ jobs:
         run: gh release create ${{ steps.version.outputs.version }} --notes-file RELEASE_NOTES.md
         env:
           GH_TOKEN: ${{ github.token }}
+
+  # Called directly: the release above is created with GITHUB_TOKEN, so a
+  # `release: published` trigger in the sidecar workflow would never fire.
+  sidecar-image:
+    needs: release
+    permissions:
+      contents: read
+    uses: ./.github/workflows/sidecar-image.yml
+    with:
+      tag: ${{ needs.release.outputs.image_tag }}
+    secrets:
+      DOCKERHUB_USERNAME: ${{ secrets.DOCKERHUB_USERNAME }}
+      DOCKERHUB_TOKEN: ${{ secrets.DOCKERHUB_TOKEN }}
