@@ -142,8 +142,8 @@ importers:
         specifier: 7.8.0
         version: 7.8.0
       '@types/shelljs':
-        specifier: 0.10.0
-        version: 0.10.0
+        specifier: 0.10.1
+        version: 0.10.1
       '@types/supertest':
         specifier: 7.2.1
         version: 7.2.1
@@ -1178,8 +1178,8 @@ packages:
   '@types/serve-static@2.2.0':
     resolution: {integrity: sha512-8mam4H1NHLtu7nmtalF7eyBH14QyOASmcxHhSfEoRyr0nP/YdoesEtU+uSRvMe96TW/HPTtkoKqQLl53N7UXMQ==}
 
-  '@types/shelljs@0.10.0':
-    resolution: {integrity: sha512-OEfyhE5Ox+FeoHbhrEDwm0kXxntO6nsyMRCFvNsIBHPZu5rV1w2OjPcLclaC/IZ1TlzZPgbeMfwAZEi5N238yQ==}
+  '@types/shelljs@0.10.1':
+    resolution: {integrity: sha512-LcgJgQ+aiMFWajtJPfCPAwyJnDWq4q7sQ4e4TZ31YPctkRiohCq3l7K/yRdE/6x/5S1nc35582qVAnkdEUoU5g==}
 
   '@types/stack-utils@2.0.3':
     resolution: {integrity: sha512-9aEbYZ3TbYMznPdcdr3SmIrLXwC/AKZXQeCf9Pgao5CKb8CyHuEX5jzWPTkvregvhRJHcpRO6BFoGW9ycaOkYw==}
@@ -4957,7 +4957,7 @@ snapshots:
       '@types/http-errors': 2.0.5
       '@types/node': 24.19.5
 
-  '@types/shelljs@0.10.0':
+  '@types/shelljs@0.10.1':
     dependencies:
       '@types/node': 24.19.5
       fast-glob: 3.3.3
