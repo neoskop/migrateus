@@ -21,8 +21,8 @@ importers:
         specifier: 11.2.1
         version: 11.2.1(@types/node@24.19.5)
       '@inquirer/expand':
-        specifier: 7.0.0
-        version: 7.0.0(@types/node@24.19.5)
+        specifier: 7.0.1
+        version: 7.0.1(@types/node@24.19.5)
       '@inquirer/figures':
         specifier: 3.0.0
         version: 3.0.0
@@ -607,8 +607,8 @@ packages:
       '@types/node':
         optional: true
 
-  '@inquirer/expand@7.0.0':
-    resolution: {integrity: sha512-DbS67g9NGTehUwwFhzgiQmgcKRtvY1mm5hznBlE2K8LH17NH/7XbFDgqItPBBS8S1ixZ6wvqhrfhJFYRj3YMaA==}
+  '@inquirer/expand@7.0.1':
+    resolution: {integrity: sha512-a/SzPOeZrILQqS67Bal1C+BP6WiAZ1+dJSsj+gWn4pBF1Wg1NQFU9+sJEh/+pkbsFqYcRkvTNaQ+ZgpiR6gucg==}
     engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
     peerDependencies:
       '@types/node': '>=18'
@@ -4317,9 +4317,9 @@ snapshots:
     optionalDependencies:
       '@types/node': 24.19.5
 
-  '@inquirer/expand@7.0.0(@types/node@24.19.5)':
+  '@inquirer/expand@7.0.1(@types/node@24.19.5)':
     dependencies:
-      '@inquirer/core': 14.0.0(@types/node@24.19.5)
+      '@inquirer/core': 14.0.1(@types/node@24.19.5)
       '@inquirer/type': 5.1.0(@types/node@24.19.5)
     optionalDependencies:
       '@types/node': 24.19.5
