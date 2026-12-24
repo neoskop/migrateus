@@ -40,7 +40,7 @@
     "@inquirer/expand": "7.0.2",
     "@inquirer/figures": "3.0.0",
     "@inquirer/password": "7.0.2",
-    "@inquirer/select": "7.0.1",
+    "@inquirer/select": "7.0.2",
     "@inquirer/type": "5.1.0",
     "@nestjs/common": "11.2.14",
     "@nestjs/core": "11.2.14",
