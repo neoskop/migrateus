@@ -27,8 +27,8 @@ importers:
         specifier: 3.0.0
         version: 3.0.0
       '@inquirer/password':
-        specifier: 7.0.1
-        version: 7.0.1(@types/node@24.19.5)
+        specifier: 7.0.2
+        version: 7.0.2(@types/node@24.19.5)
       '@inquirer/select':
         specifier: 7.0.1
         version: 7.0.1(@types/node@24.19.5)
@@ -664,8 +664,8 @@ packages:
       '@types/node':
         optional: true
 
-  '@inquirer/password@7.0.1':
-    resolution: {integrity: sha512-BGhhX0zKX3QhJgAAacHdpGVT3Cz2EsvKlRU9s6ysGIGNCQbjR3x3M8tLjtmi43bD86b3Vf1mP9HufgvPWlX6NQ==}
+  '@inquirer/password@7.0.2':
+    resolution: {integrity: sha512-MOzVB3zYOHneyyZRHRZ9+owTzQrSYJ/hHrvb6oObo15PtIgp2r5VPS2o7A1j0hKp4NIR7cgPnGwQYrE9NFV8Mg==}
     engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
     peerDependencies:
       '@types/node': '>=18'
@@ -4373,10 +4373,10 @@ snapshots:
     optionalDependencies:
       '@types/node': 24.19.5
 
-  '@inquirer/password@7.0.1(@types/node@24.19.5)':
+  '@inquirer/password@7.0.2(@types/node@24.19.5)':
     dependencies:
       '@inquirer/ansi': 3.0.0
-      '@inquirer/core': 14.0.1(@types/node@24.19.5)
+      '@inquirer/core': 14.0.2(@types/node@24.19.5)
       '@inquirer/type': 5.1.0(@types/node@24.19.5)
     optionalDependencies:
       '@types/node': 24.19.5
