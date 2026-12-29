@@ -24,8 +24,8 @@ importers:
         specifier: 7.0.3
         version: 7.0.3(@types/node@24.19.5)
       '@inquirer/figures':
-        specifier: 3.0.0
-        version: 3.0.0
+        specifier: 3.0.1
+        version: 3.0.1
       '@inquirer/password':
         specifier: 7.0.2
         version: 7.0.2(@types/node@24.19.5)
